@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Porcelain Heater - Kunal Electrical Industries</title>
+  <style>
+    :root {
+      --primary: #e63946;
+      --primary-dark: #c1121f;
+      --secondary: #1d3557;
+      --dark: #111;
+      --light: #f5f5f5;
+      --gray: #ddd;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #000;
+      color: var(--light);
+      line-height: 1.6;
+    }
+
+    /* Header Section */
+    .hero-section {
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), ;
+      /* url('Product and Product categories/1.IMMERSION WATER HEATER/COMMERCIAL WATER HEATER/WhatsApp Image 2025-08-07 at 7.37.47 PM.jpeg') no-repeat center center/cover; */
+      position: relative;
+      text-align: center;
+      padding: 100px 20px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      /* min-height: 60vh; */
+    }
+
+    .hero-section h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-section p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Image + Text Section */
+    .product-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      gap: 40px;
+      margin: 80px auto;
+      padding: 0 20px;
+      max-width: 1200px;
+      flex-wrap: wrap;
+      /* border: 2px solid white; */
+    }
+
+    .product-section .image-container {
+      flex: 1;
+      min-width: 40rem;
+      border-radius: 12px;
+      overflow: hidden;
+      /* border: 2px solid white; */
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .product-section .image-container img {
+
+
+      width: 100%;
+      /* parent ke hisaab se chalega */
+      max-width: 40rem;
+      /* maximum width fix */
+      height: auto;
+      /* aspect ratio maintain */
+      max-height: 30rem;
+      /* max height control */
+      object-fit: cover;
+      /* neatly crop karega */
+      border-radius: 12px;
+      display: block;
+      transition: var(--transition);
+    }
+
+    .product-section .content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .product-section .content h2 {
+      font-size: 24px;
+      color: #1c3d5d;
+    }
+
+    .product-section .content p {
+      font-size: 16px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .product-section .content ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+
+    .product-section .content ul li {
+      font-size: 16px;
+      color: #555;
+    }
+
+    .product-section .content strong {
+      font-weight: bold;
+    }
+
+
+    .product-section .image-container:hover img {
+      transform: scale(1.03);
+    }
+
+    .product-section .content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .product-section .content h2 {
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      color: var(--light);
+      position: relative;
+      padding-bottom: 15px;
+    }
+
+    .product-section .content h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 80px;
+      height: 4px;
+      background: var(--primary);
+    }
+
+    .product-section .content p {
+      margin-bottom: 20px;
+      color: white;
+    }
+
+    .product-section .content ul {
+      list-style: none;
+      margin: 25px 0;
+    }
+
+    .product-section .content ul li {
+      margin-bottom: 12px;
+      padding-left: 30px;
+      position: relative;
+      color: white;
+    }
+
+    .product-section .content ul li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: bold;
+    }
+
+    /* Product Grid */
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin: 40px 0;
+      position: relative;
+      padding-bottom: 15px;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 4px;
+      background: var(--primary);
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      padding: 40px 20px;
+      max-width: 1600px;
+      margin: 0 auto;
+      /* border: 2px solid white; */
+    }
+
+    .product-card {
+      background: linear-gradient(145deg, #1a1a1a, #222);
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      /* border: 2px solid white; */
+      /* max-width: 1500px; */
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(230, 57, 70, 0.2);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      /* border: 2px solid white; */
+    }
+
+    .product-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: var(--light);
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .product-description {
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      color: var(--gray);
+      flex-grow: 1;
+    }
+
+    .product-link {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+      margin-top: auto;
+    }
+
+    .product-link:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-section h1 {
+        font-size: 2.5rem;
+      }
+
+      .product-section {
+        flex-direction: column;
+        margin: 50px auto;
+      }
+
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-section {
+        padding: 60px 20px;
+      }
+
+      .hero-section h1 {
+        font-size: 2rem;
+      }
+
+      .product-section .content h2 {
+        font-size: 1.8rem;
+      }
+
+    }
+
+    .intro-text {
+      max-width: 800px;
+      
+      margin: 0 auto;
+    
+      text-align: center;
+     
+      font-size: 1.3rem;
+      
+      line-height: 1.8;
+      
+      color: var(--light);
+      
+      margin-bottom: 2rem;
+    }
+
+    
+    @media (max-width: 768px) {
+      .intro-text {
+        font-size: 1.1rem;
+        padding: 0 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <section class="hero-section">
+    <h1>PORCELAIN HEATERS</h1>
+    <p>Premium industrial heating solutions from Kunal Electrical Industries</p>
+  </section>
+
+  <!-- Image + Text Section -->
+  <section class="product-section">
+    <div class="image-container">
+      <img
+        src="Product and Product categories/13.PORCELAIN,BOBBIN,CERAMIC/PORCELAIN HEATER/20250805_1656_Copper Cylindrical Components_remix_01k1wxw9gefcsr5f66t6xdk2jr.png"
+        alt="Porcelain Heater">
+      <p class="par-p" style="margin-top: 2rem;">High-quality porcelain insulation used in the construction of our
+        porcelain heaters reduces electrical risks
+        and guarantees steady operation even in the most adverse circumstances. Without sacrificing safety, they are
+        made to resist mechanical stress and heat shocks. They are hence dependable for high-temperature, continuous
+        operations. You invest in peace of mind when you work with Kunal Electrical Industries, not just heaters. This
+        dedication to safety is part of what makes us a preferred porcelain heater supplier in India for businesses that
+        cannot compromise on security.</p>
+    </div>
+    <div class="content">
+      <h2>Advantages That Set Our Porcelain Heaters Apart</h2>
+      <p>At Kunal Electrical Industries, we are recognized as a leading porcelain heater manufacturer in India with
+        decades of expertise in electrical heating solutions. Our porcelain heaters are designed with durability,
+        efficiency, and precision.</p>
+      <p><strong>Operating Principle:</strong> These heaters use resistance wires inside a solid porcelain body,
+        ensuring longevity and insulation.</p>
+      <p><strong>Significance:</strong> They are adaptable and essential for many industrial operations due to their
+        endurance and versatility.</p>
+      <ul>
+        <li>Energy-efficient design reduces electricity consumption</li>
+        <li>Uniform heat distribution for better output quality</li>
+        <li>Designed for easy mounting and quick replacements</li>
+        <li>Cost-effective solution for small and large industries alike</li>
+        <li>Backed by expert support and years of manufacturing excellence</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- Product Grid -->
+  <h2 class="section-title">Our Porcelain Heater Products</h2>
+  <p class="intro-text">When you partner with a trusted porcelain heater supplier in India, you expect quality and
+    value—and that’s exactly
+    what we deliver. Our heaters are engineered to provide unmatched performance, saving energy and lowering operational
+    costs.</p>
+  <div class="products-grid">
+    <div class="product-card">
+      <img class="product-image"
+        src="Product and Product categories/13.PORCELAIN,BOBBIN,CERAMIC/PORCELAIN HEATER/20250805_1659_Bamboo Curtain Rods_remix_01k1wy30s8fhgrnn3sbc0k5164.png"
+        alt="Heating and drying units for textiles">
+      <div class="product-title">Heating and drying units for textiles</div>
+      <p class="product-description">High-quality porcelain insulation used in the construction of our porcelain heaters
+        reduces electrical risks and guarantees steady operation even in the most adverse circumstances.</p>
+      <a href="#" class="product-link">Get a Quote</a>
+    </div>
+   
+    
+    <div class="product-card">
+      <img class="product-image"
+        src="Product and Product categories/1.IMMERSION WATER HEATER/STEAM AND SAUNA HEATING ELEMENT/20250807_2002_Industrial Heating Element_remix_01k22da3mcf5fb4jm0frn9gyk5.png"
+        alt="Ceramic Heating Unit">
+      <div class="product-title">Ceramic Heating Unit</div>
+      <p class="product-description">This dedication to safety is part of what makes us a preferred porcelain heater
+        supplier in India for businesses that cannot compromise on security.</p>
+      <a href="#" class="product-link">Get a Quote</a>
+    </div>
+   
+    
+    <div class="product-card">
+      <img class="product-image"
+        src="Product and Product categories/1.IMMERSION WATER HEATER/COFFEE MACHINE HEATING ELEMENT/20250807_1925_Heating Element Close-Up_remix_01k22b73m8f4t954nn01htkb7y.png"
+        alt="Energy Efficient Heater">
+      <div class="product-title">Energy Efficient Heater</div>
+      <p class="product-description">We are pleased to work with some of the most exacting industries in India, where
+        steady heating is essential, as a reputable porcelain heater provider.</p>
+      <a href="#" class="product-link">Get a Quote</a>
+    </div>
+    <div class="product-card">
+      <img class="product-image"
+        src="Product and Product categories/20250807_1957_Industrial Components Display_remix_01k22d0ysjf6haenz8jnzap0aw.png"
+        alt="Durable Industrial Heater">
+      <div class="product-title">Durable Industrial Heater</div>
+      <p class="product-description">Your production process may succeed or fail depending on the heating solutions you
+        choose.</p>
+      <a href="#" class="product-link">Get a Quote</a>
+    </div>
+  </div>
+</body>
+
+</html>
