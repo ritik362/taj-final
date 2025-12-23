@@ -432,7 +432,7 @@
                                 <div class="apl-submenu-content">
                                     <a href="#"
                                         class="openProductPopup"
-                                        data-title="Ceramic Cross Heater"
+                                        data-title="J-Type Thermocouple"
                                         data-img="img/11.THERMOCOUPLES/J-TYPE K-TYPE THERMOCOUPLES/20250806_2108_Professional Probe Photoshoot_remix_01k1zypazmftsb6x67zakv1gfa.png"
                                         data-text="Provides high accuracy and stability in low to medium temperature industrial operations.">
                                         J-Type Thermocouple</a>
@@ -444,7 +444,7 @@
                                         K-Type Thermocouple</a>
                                     <a href="#"
                                         class="openProductPopup"
-                                        data-title="Ceramic Cross Heater"
+                                        data-title="PT100 RTD/PT500 RTD/PT1000 RTD/PT500/Thermocouple"
                                         data-img="img/11.THERMOCOUPLES/J-TYPE K-TYPE THERMOCOUPLES/20250806_2100_Professional Thermocouple Setup_remix_01k1zy7ppzfbwtq9pj1z2tztrs.png"
                                         data-text="A flexible heating option for a range of commercial and industrial uses is the U-shaped air heater. Its distinctive U-shaped design optimizes">
                                         PT100 RTD/PT500 RTD/PT1000 RTD/PT500/Thermocouple</a>
@@ -572,13 +572,13 @@
                                         Glass Heater</a>
                                     <a href="#"
                                         class="openProductPopup"
-                                        data-title="Mica Strip Heater"
+                                        data-title="Bobbin Type"
                                         data-img="img/4.ALKALINE AND CHEMICAL HEATERS/BOBBIN-TYPE IMMERSION HEATER (IN SS AND LEAD)/ChatGPT Image Aug 5, 2025, 03_24_17 PM.png"
                                         data-text="Designed for efficient and uniform surface heating Ideal for plastic processing machines and industrial heating applications.">
                                         Bobbin Type</a>
                                     <a href="#"
                                         class="openProductPopup"
-                                        data-title="Mica Strip Heater"
+                                        data-title="Alkaline Immersion Heater"
                                         data-img="img/4.ALKALINE AND CHEMICAL HEATERS/ALKALINE IMMERSION HEATER/20250806_1752_Unique Photoshoot Concept_remix_01k1zkfdf6e8mbhcyrjnpqweeq.png"
                                         data-text="The Alkaline Immersion Heater is specifically used for the heating of alkaline solutions in industry. Made from high-grade">
                                         Alkaline Immersion Heater</a>
@@ -599,25 +599,25 @@
                                         Dumbbell Type</a>
                                     <a href="#"
                                         class="openProductPopup"
-                                        data-title="Mica Strip Heater"
+                                        data-title="Resistance Wire Coil Heating"
                                         data-img="img/15.SILICON CARBIDE AND COIL HEATING ELEMENTS/RESISTANCE WIRE COIL HEATING ELEMENT/20250806_2057_Professional Coil Photoshoot_remix_01k1zy1zdme2c8awbn6x5vwmtc.png"
                                         data-text="Resistance Wire Coil Heating Element is suitable for precise heating in industrial and laboratory use.">
                                         Resistance Wire Coil Heating</a>
                                     <a href="#"
                                         class="openProductPopup"
-                                        data-title="Mica Strip Heater"
+                                        data-title="Standard Silicon Carbide Heater"
                                         data-img="img/15.SILICON CARBIDE AND COIL HEATING ELEMENTS/STANDARD SILICON CARBIDE HEATING ELEMENT/20250806_2028_Professional Photoshoot Tubes_remix_01k1zwckvpf9gammygq05mmktn.png"
                                         data-text="Standard Silicon Carbide Heating Element provides stable and consistent heat for industrial furnaces and kilns.">
                                         Standard Silicon Carbide Heater</a>
                                     <a href="#"
                                         class="openProductPopup"
-                                        data-title="Mica Strip Heater"
+                                        data-title="U-Type Silicon Carbide Heater"
                                         data-img="img/15.SILICON CARBIDE AND COIL HEATING ELEMENTS/U-TYPE SILICON CARBIDE HEATING ELEMENT/20250806_2049_Professional Studio Setup_remix_01k1zxj9gxeebsw6vegj50gkfv.png"
                                         data-text="It has a U-shaped design, offering uniform heating on two sides, and is appropriate for furnaces, kilns, and high-temperature ovens.">
                                         U-Type Silicon Carbide Heater</a>
                                     <a href="#"
                                         class="openProductPopup"
-                                        data-title="Mica Strip Heater"
+                                        data-title="W-Type Silicon Carbide Heater"
                                         data-img="img/15.SILICON CARBIDE AND COIL HEATING ELEMENTS/W-TYPE SILICON CARBIDE HEATING ELEMENT/20250806_2051_Unique Photoshoot Styling_remix_01k1zxqv5rehbrjpdy557cv5nk.png"
                                         data-text="High-temperature heater designed for extreme heating conditions Offers excellent thermal efficiency and long service life in industrial furnaces.">
                                         W-Type Silicon Carbide Heater</a>
@@ -695,7 +695,7 @@
                                         Cast-in Mica Tubular Heater</a>
                                     <a href="#"
                                         class="openProductPopup"
-                                        data-title="Mica Strip Heater"
+                                        data-title="Mini Coil Heater Cast in Brass"
                                         data-img="img/8.CAST-IN HEATERS/MINI COIL HEATER CAST-IN BRASS/20250806_1818_Professional Photoshoot Setup_remix_01k1zn0377fvkaghaq6dmtwep0.png"
                                         data-text="The Mini Coil Heater Cast-In Brass provides a compact but strong heating solution in corrosion-resistant brass casing.">
                                         Mini Coil Heater Cast in Brass</a>
